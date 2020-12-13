@@ -1,5 +1,5 @@
 # Schnittstellen
-Alle Schnittstellen sind unter [https://mensatalk.herokuapp.com/](https://mensatalk.herokuapp.com/) erreichbar.
+All API`s are available on [https://mensatalk.herokuapp.com/](https://mensatalk.herokuapp.com/).
 
 ## Chatrooms
 
