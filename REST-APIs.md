@@ -1,4 +1,3 @@
-# Schnittstellen
 All API`s are available on [https://mensatalk.herokuapp.com/](https://mensatalk.herokuapp.com/).
 
 ## Chatrooms
