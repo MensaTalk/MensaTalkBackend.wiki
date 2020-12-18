@@ -52,7 +52,7 @@ Return detailed information for one user:
 
 * **PUT: /users**
 
-Request post list of chatmessages: 
+Update one user: 
 ```
 curl --location --request PUT 'http://localhost:8080/users' \
 --header 'Authorization: Bearer myToken' \
