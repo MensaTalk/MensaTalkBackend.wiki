@@ -48,3 +48,21 @@ Return sessiontoken for this User:
     "token": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJPbGl2ZXIiLCJleHAiOjE2MDc4Nzc3ODMsImlhdCI6MTYwNzg1OTc4M30.eT2NY_VgOureuXfwzMNgZ9N4FO8mB9zlnx193vm6Qd3ppoFvWjUl-oYTTYDoLnsFzQ54_xZtZTEcHlyg5syuHQ"
 }
 ```
+
+* **POST: /verifyUserNameWithToken**
+
+Request:
+```
+curl --location --request POST 'http://localhost:8080/verifyUserNameWithToken' \
+--header 'Authorization: Bearer serverToken' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+    "userName": "Oliver",
+    "jwtToken": "token i want to verify"
+
+}'
+```
+
+Return id for this User:
+
+1000
