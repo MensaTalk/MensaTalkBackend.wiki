@@ -1,3 +1,6 @@
+All API`s are available on [https://mensatalk.herokuapp.com/](https://mensatalk.herokuapp.com/).
+
+
 ## Chatrooms
 
 * **GET: /chatrooms**
@@ -36,5 +39,21 @@ Return detailed information for one room:
 {
     "id": 1,
     "name": "Room 1"
+}
+```
+
+* **POST: /chatrooms**
+
+curl --location --request POST 'http://localhost:8080/chatrooms' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+    "name": "New Table Name!"
+}'
+
+Return detailed information for new room:
+``` JSON
+{
+    "id": x,
+    "name": "New Table Name!"
 }
 ```
