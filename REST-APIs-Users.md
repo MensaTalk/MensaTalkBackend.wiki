@@ -59,7 +59,6 @@ curl --location --request PUT 'http://localhost:8080/users' \
 --header 'Content-Type: application/json' \
 --data-raw '{
     "id": 999,
-    "username": "abteilung6",
     "age": 26,
     "interests": "Sasd",
     "status": "Whats up ppl??"
